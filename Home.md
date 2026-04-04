@@ -1,4 +1,3 @@
-Welcome to the ICS-Calendar wiki!
 # Bienvenue sur le Wiki de ICS-Calendar 📅
 
 **ICS-Calendar** est l'outil indispensable pour les utilisateurs de **RHTime**. Il vous permet de transformer votre planning professionnel (souvent verrouillé en format XML) en événements de calendrier (`.ics`) parfaitement intégrés à votre smartphone.
@@ -12,24 +11,27 @@ Welcome to the ICS-Calendar wiki!
 ---
 
 ### 📖 Sommaire
-* [[Guide-de-Conversion-RHTime]] (Méthode recommandée)
-* [[Importation-Locale]]
-* [[Données-et-Champs-conservés]]
-* [[Installation-de-l'APK]]
+* [📲 Installation de l'APK](#installation-de-lapk)
+* [🚀 Guide de Conversion RHTime](#comment-convertir-votre-horaire-rhtime) (Méthode recommandée)
+* [📂 Importation Locale](#importation-locale)
+* [📊 Données et champs conservés](#donnees-et-champs-conserves)
 
-# Installation de l'APK
+---
+
+## Installation de l'APK
 
 L'application n'étant pas sur le Play Store, voici la marche à suivre :
 
-1. Téléchargez l'APK depuis l'onglet **Releases**.
+1. Téléchargez l'APK depuis l'onglet **Releases** de ce dépôt.
 2. Autorisez l'installation depuis des sources inconnues dans vos paramètres Android.
 3. Installez et lancez !
 
-*Note : Si Google Play Protect affiche un avertissement, cliquez sur "Détails" puis "Installer quand même".*
+> [!IMPORTANT]
+> **Play Protect** : Si Google Play Protect affiche un avertissement, cliquez sur "Détails" puis "Installer quand même". Le projet est open-source et ne collecte aucune donnée.
 
+---
 
-
-# Comment convertir votre horaire RHTime
+## Comment convertir votre horaire RHTime
 
 L'application facilite la récupération de votre planning via un navigateur intégré.
 
@@ -48,7 +50,9 @@ Dès que vous avez cliqué sur "Exporter", l'application prend le relais :
     * **Ouverture instantanée** : Pour ajouter les horaires dans votre calendrier système (Google, Outlook, etc.).
     * **Option de partage** : Pour envoyer le fichier `.ics` via WhatsApp, Email ou le sauvegarder sur votre Cloud.
 
-# Importation Locale
+---
+
+## Importation Locale
 
 Si vous possédez déjà un fichier `.xml` exporté manuellement de RHTime :
 
@@ -56,7 +60,9 @@ Si vous possédez déjà un fichier `.xml` exporté manuellement de RHTime :
 2. Sélectionnez votre fichier dans le dossier "Téléchargements".
 3. L'application traitera le fichier exactement comme s'il sortait du navigateur intégré.
 
-# Précision des données converties
+---
+
+## Données et champs conservés
 
 Contrairement à d'autres convertisseurs basiques, **ICS-Calendar** extrait et réinjecte l'intégralité des informations fournies par RHTime dans les champs correspondants du calendrier :
 
@@ -69,3 +75,5 @@ Contrairement à d'autres convertisseurs basiques, **ICS-Calendar** extrait et r
 | **Note** | Description / Notes complémentaires |
 
 *Cela vous permet de retrouver vos consignes spécifiques ou vos numéros de poste directement dans la notification de votre calendrier.*
+
+---
